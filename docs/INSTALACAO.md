@@ -15,7 +15,7 @@ Guia passo a passo para instalar, abrir e remover o NaMarra Coda no Windows.
 ## 2. Baixar
 
 1. Abra a página de Releases do repositório.
-2. Baixe o asset **`NaMarraCoda-Setup.exe`** (≈ 615 MB / 644.975.104 bytes).
+2. Baixe o asset **`NaMarraCoda-Setup.exe`** (≈ 1,15 GB / 1.235.739.648 bytes).
 3. Baixe também o `SHA256SUMS.txt`, quando disponível na Release.
 
 ## 3. Conferir a integridade (opcional, recomendado)
@@ -29,7 +29,7 @@ Get-FileHash .\NaMarraCoda-Setup.exe -Algorithm SHA256 | Format-List
 O hash precisa ser exatamente:
 
 ```text
-E2D2EF233B8DF0ED09FC6EAA268700AF80CF9534792D2C646F119A07889D971D
+120DD634954D7A68D4F733DF110FF3017D11D4ED78328C778DD3AEF28226E3A5
 ```
 
 Se não bater, apague o arquivo e baixe novamente.
@@ -92,7 +92,7 @@ Start-Process .\NaMarraCoda-Setup.exe -ArgumentList "/silent" -Wait
 
 | Sintoma | O que verificar |
 |---|---|
-| Instalador não abre | Confira se baixou os 644.975.104 bytes completos e se o SHA-256 bate. |
+| Instalador não abre | Confira se baixou os 1.235.739.648 bytes completos e se o SHA-256 bate. |
 | SmartScreen bloqueia | “Mais informações → Executar assim mesmo”. |
 | App não abre | Verifique se há processo antigo do app aberto e tente encerrar pelo Gerenciador de Tarefas. |
 | Dashboard vazio | É normal em instalação nova: os números aparecem depois das primeiras conversas. |
