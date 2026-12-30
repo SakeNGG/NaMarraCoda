@@ -1,43 +1,27 @@
 # Avisos de terceiros — NaMarra Coda
 
-O NaMarra Coda é distribuído sob a licença MIT (ver `LICENSE`).
-A montagem usa componentes de terceiros, listados abaixo com suas licenças originais preservadas.
+O **NaMarra Coda** é distribuído sob a licença MIT (veja [`LICENSE`](./LICENSE)). O aplicativo usa componentes de terceiros que mantêm suas próprias licenças. Este arquivo resume os principais componentes e onde consultar os textos completos.
 
-## Base do aplicativo desktop
+## Componentes do aplicativo
 
-| Componente | Origem | Licença | Observação |
+| Componente | Origem | Licença | Uso no NaMarra Coda |
 |---|---|---|---|
-| LarpCode Desktop 1.1.1 | https://github.com/Tazmyan/LarpCode | MIT | Base Electron do app (`electron/` + `desktop-pkg/out`, `desktop-pkg/node_modules`). Cópia da licença em `licenses/LarpCode-LICENSE.txt` e `electron/LICENSE`. |
-| Electron 44.9.1 | https://github.com/electron/electron | MIT | Runtime em `electron/` (`NaMarraCoda.exe` = electron renomeado). Avisos de Chromium em `electron/LICENSES.chromium.html`. |
-| OpenCode CLI 1.1.1 | https://github.com/sst/opencode | MIT | Motor em `desktop-pkg/resources/opencode-cli.exe` (binário redistribuído pelo LarpCode). |
+| LarpCode Desktop 1.1.1 | https://github.com/Tazmyan/LarpCode | MIT | Base do aplicativo desktop |
+| Electron 44.9.1 | https://github.com/electron/electron | MIT | Runtime da interface desktop |
+| OpenCode CLI 1.1.1 | https://github.com/sst/opencode | MIT | Motor local de conversas e ferramentas |
+| whisper.cpp | https://github.com/ggml-org/whisper.cpp | MIT | Ditado por voz local, incluindo os modelos ggml distribuídos com o aplicativo |
+| electron-log | https://github.com/megahertz/electron-log | MIT | Registro local de logs |
+| electron-updater | https://github.com/electron-userland/electron-builder | MIT | Verificação e instalação de atualizações |
+| electron-context-menu | https://github.com/sindresorhus/electron-context-menu | MIT | Menu de contexto |
+| @zip.js/zip.js | https://github.com/gildas-lormeau/zip.js | BSD-3-Clause | Leitura e compactação de arquivos |
+| lighthouse | https://github.com/GoogleChrome/lighthouse | Apache-2.0 | Diagnóstico e desempenho |
 
-## Dependências Node embarcadas (`desktop-pkg/node_modules`)
+## Skills e catálogos
 
-| Pacote | Licença |
-|---|---|
-| electron-log | MIT |
-| electron-updater | MIT |
-| electron-context-menu | MIT |
-| @zip.js/zip.js | BSD-3-Clause |
-| lighthouse | Apache-2.0 |
+- Os conteúdos de **skills** mantêm as licenças originais declaradas por seus autores (MIT, Apache-2.0, GPL-3.0-or-later ou os termos do próprio pacote). Os arquivos de licença individuais acompanham os respectivos pacotes dentro do aplicativo.
+- O catálogo registra a licença de cada skill quando essa informação está disponível.
+- **Agentes, jailbreaks, prompts e temas de exemplo** do NaMarra Coda são de autoria do projeto (MIT), salvo quando o próprio arquivo indicar outra origem ou licença.
 
-Cada pacote mantém seu `LICENSE` dentro da própria pasta em `desktop-pkg/node_modules/<pacote>/`.
+## Textos completos das licenças
 
-## Skills / skills packs curados (`desktop-pkg/namarra/defaults/skills`)
-
-Os conteúdos de skills foram copiados do catálogo local do projeto e **mantêm as licenças originais** declaradas por cada autor (MIT, Apache-2.0, GPL-3.0-or-later ou termos no `LICENSE.txt` do próprio pacote). Arquivos de licença individuais permanecem dentro das respectivas pastas, por exemplo:
-
-- `frontend-design/frontend-design/LICENSE.txt`
-- `mcp-builder/LICENSE.txt`
-- `mcp-builder/mcp-builder/LICENSE.txt`
-- `ui-ux-pro-max/ui-ux-pro-max/data/google-font-licenses.json`
-
-O catálogo índice (`desktop-pkg/namarra/skills-index.json`) registra o campo `license` por item quando disponível.
-
-## Agentes, jailbreaks e temas de exemplo
-
-`desktop-pkg/namarra/defaults/agents`, `.../jailbreaks` e `.../themes` são textos de configuração de exemplo do próprio projeto NaMarra Coda (MIT), exceto quando o arquivo declare outra origem.
-
-## Conteúdo não embarcado
-
-Não fazem parte deste pacote: Archive Code, ArchiveGuard/proxy, componentes GPL-3.0 do OpenCode Infinite, nem os pacotes de skills excluídos por tamanho ou por não terem `SKILL.md` na raiz.
+As licenças completas dos componentes de terceiros ficam na pasta de instalação do aplicativo e nos pacotes incluídos por ele, e também podem ser consultadas nos repositórios oficiais indicados acima.
