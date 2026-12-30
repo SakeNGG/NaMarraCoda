@@ -31,6 +31,11 @@ Todas as datas referem-se ao build desktop Windows.
 - Excluir a sessão ativa encerra a aba correspondente e o app volta ao estado limpo sem erro ao reiniciar.
 - Lista de conversas reflete imediatamente exclusões e arquivamentos feitos em outro lugar.
 - Abrir conversa removida mostra toast “Essa conversa foi excluída.” e não tenta abrir a aba.
+- **Busca da sidebar:** removido o anel/outline duplicado que aparecia dentro da pill ao focar; o destaque fica só no contorno externo.
+- **Modos:** botão movido da barra do compositor para a sidebar, com ícone próprio e abertura do modal por lá.
+- **Modal Modos:** títulos, números e nomes dos modos agora usam fonte legível (Segoe UI), com pesos e tamanhos ajustados.
+- **Ditado em tempo real:** parciais exibidos durante a fala via `whisper-server.exe` persistente (~1 s para o primeiro parcial, ~0,8 s entre atualizações), com transcrição final rápida; fallback para `whisper-cli.exe` com modelo base curto (`ggml-base-q5_1.bin`).
+- **Ditado:** servidor aquecido em background no boot e encerrado junto com o app.
 
 ### Removido
 - Controle **DITADO** da interface.
@@ -38,6 +43,6 @@ Todas as datas referem-se ao build desktop Windows.
 - Dados de exemplo/mock no Dashboard: números exibidos vêm do banco local.
 
 ### Distribuição
-- Instalador: `NaMarraCoda-Setup.exe` — 644.975.104 bytes.
-- SHA-256: `E2D2EF233B8DF0ED09FC6EAA268700AF80CF9534792D2C646F119A07889D971D`.
+- Instalador: `NaMarraCoda-Setup.exe` — 1.235.739.648 bytes (~ 1,15 GB, inclui `whisper-server.exe` e o modelo base de fallback).
+- SHA-256: `120DD634954D7A68D4F733DF110FF3017D11D4ED78328C778DD3AEF28226E3A5`.
 - Requisitos: Windows 10/11 x64, 2 GB livres recomendados, 4 GB de RAM (8 GB recomendados).
