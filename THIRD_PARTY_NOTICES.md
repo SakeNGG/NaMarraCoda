@@ -6,7 +6,6 @@ O **NaMarra Coda** é distribuído sob a licença MIT (veja [`LICENSE`](./LICENS
 
 | Componente | Origem | Licença | Uso no NaMarra Coda |
 |---|---|---|---|
-| LarpCode Desktop 1.1.1 | https://github.com/Tazmyan/LarpCode | MIT | Base do aplicativo desktop |
 | Electron 44.9.1 | https://github.com/electron/electron | MIT | Runtime da interface desktop |
 | OpenCode CLI 1.1.1 | https://github.com/sst/opencode | MIT | Motor local de conversas e ferramentas |
 | whisper.cpp | https://github.com/ggml-org/whisper.cpp | MIT | Ditado por voz local, incluindo os modelos ggml distribuídos com o aplicativo |

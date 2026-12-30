@@ -264,7 +264,7 @@ Detalhes e instruções para limpar os dados: [`docs/PRIVACIDADE.md`](./docs/PRI
 ## Licença e créditos
 
 - **NaMarra Coda** — MIT © 2026 NaMarra Infinite. Veja [`LICENSE`](./LICENSE).
-- O aplicativo utiliza componentes de terceiros sob licenças próprias (base desktop, runtime, motor local, dependências, `whisper.cpp` e catálogos de skills). Os avisos estão em [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md); as licenças completas acompanham o aplicativo instalado.
+- O aplicativo utiliza componentes de terceiros sob licenças próprias (runtime, motor local, dependências, `whisper.cpp` e catálogos de skills). Os avisos estão em [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md); as licenças completas acompanham o aplicativo instalado.
 - Skills, agentes, jailbreaks, prompts e temas mantêm as licenças e autorias declaradas em cada catálogo ou arquivo.
 
 <p align="center">
