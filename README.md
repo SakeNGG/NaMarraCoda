@@ -64,12 +64,12 @@ A interface é 100% em português do Brasil. O tema padrão é o **NaMarra**: pr
 
 1. Baixe o instalador na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**:
 
-   **`NaMarraCoda-Setup.exe`** — 644.975.104 bytes (≈ 615 MB)
+   **`NaMarraCoda-Setup.exe`** — 1.235.739.648 bytes (≈ 1,15 GB)
 
 2. Confira o SHA-256 (assinatura em [Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)):
 
    ```text
-   E2D2EF233B8DF0ED09FC6EAA268700AF80CF9534792D2C646F119A07889D971D
+   120DD634954D7A68D4F733DF110FF3017D11D4ED78328C778DD3AEF28226E3A5
    ```
 
 3. Execute o instalador e aguarde a extração. Ao final são criados os atalhos **NaMarra Coda** (Desktop e Menu Iniciar) e **NaMarra Coda CLI**.
