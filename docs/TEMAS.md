@@ -34,6 +34,18 @@ O card do tema ativo fica destacado com o contorno verde. Cada card mostra o nom
 | **Midnight Cobalt** | azul profundo studio |
 | **Graphite Studio** | grafite fosco suave |
 
+## Galeria
+
+Alguns temas aplicados na tela Dashboard:
+
+| **Sakura** — pétalas caindo | **Fogo** — brasas subindo |
+|---|---|
+| ![Tema Sakura](../screenshots/10-temas-sakura.png) | ![Tema Fogo](../screenshots/11-temas-fogo.png) |
+| **Oceano Vivo** — ondas, chuva e gotas | **Neve** — flocos sobre azul-noite |
+| ![Tema Oceano Vivo](../screenshots/12-temas-oceano-vivo.png) | ![Tema Neve](../screenshots/13-temas-neve.png) |
+| **Cyber Cyan** — ciano elétrico OLED | **Infinity Matrix** — preto puro + matrix |
+| ![Tema Cyber Cyan](../screenshots/14-temas-cyber-cyan.png) | ![Tema Infinity Matrix](../screenshots/15-temas-infinity-matrix.png) |
+
 ## Tema padrão NaMarra
 
 O tema padrão usa fundo `#050505`, superfícies escuras em tons de grafite/verde e os verdes `#65F044` e `#9AFF20` como destaque. É o visual associado ao Marrento, a capivara dev.

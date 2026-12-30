@@ -153,6 +153,16 @@ O app traz **19 temas** com cenas de fundo próprias, incluindo **NaMarra** (pad
 
 Troque em **Configurações › Geral › Aparência**. A lista completa, com descrições, está em [`docs/TEMAS.md`](./docs/TEMAS.md).
 
+Um pouco deles, com a interface em cada tema:
+
+| **Sakura** — pétalas caindo | **Fogo** — brasas subindo |
+|---|---|
+| ![Tema Sakura](./screenshots/10-temas-sakura.png) | ![Tema Fogo](./screenshots/11-temas-fogo.png) |
+| **Oceano Vivo** — ondas, chuva e gotas | **Neve** — flocos sobre azul-noite |
+| ![Tema Oceano Vivo](./screenshots/12-temas-oceano-vivo.png) | ![Tema Neve](./screenshots/13-temas-neve.png) |
+| **Cyber Cyan** — ciano elétrico OLED | **Infinity Matrix** — preto puro + matrix |
+| ![Tema Cyber Cyan](./screenshots/14-temas-cyber-cyan.png) | ![Tema Infinity Matrix](./screenshots/15-temas-infinity-matrix.png) |
+
 ### Ditado por voz local
 
 Fale e o texto entra no composer. O ditado usa **`whisper.cpp`** no seu computador, em **português (pt-BR)**, com modelo `ggml-large-v3-turbo-q5_0.bin`. Os parciais aparecem durante a fala e a gravação para sozinha quando você faz uma pausa.
