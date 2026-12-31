@@ -17,7 +17,7 @@ O instalador inclui o motor e os modelos locais de ditado por voz; por isso o ar
 ## 2. Baixar
 
 1. Abra a página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**.
-2. Baixe o arquivo **`NaMarraCoda-Setup.exe`** — **1.235.983.872 bytes** (≈ 1178,73 GB).
+2. Baixe o arquivo **`NaMarraCoda-Setup.exe`** — **1.235.986.944 bytes** (≈ 1178,73 GB).
 3. Opcionalmente, baixe também o `SHA256SUMS.txt` para conferir a integridade junto com o instalador.
 
 ## 3. Conferir a integridade (recomendado)
@@ -31,7 +31,7 @@ Get-FileHash .\NaMarraCoda-Setup.exe -Algorithm SHA256 | Format-List
 O hash precisa ser exatamente:
 
 ```text
-237A275EECF1B791D45D5742C4FDE556760E23D628DDA88B24DB0898916384C9
+39DC25B598FE770610B9E256F3D99E7F59CB03B275A3E2033736A9308C9BC8D6
 ```
 
 Se não bater, apague o arquivo e baixe novamente. Um download interrompido pode gerar um executável incompleto.
@@ -100,7 +100,7 @@ Há dois caminhos:
 
 | Sintoma | O que verificar |
 |---|---|
-| Instalador não abre | Confira se o arquivo tem os 1.235.983.872 bytes completos e se o SHA-256 bate. |
+| Instalador não abre | Confira se o arquivo tem os 1.235.986.944 bytes completos e se o SHA-256 bate. |
 | SmartScreen bloqueia | **Mais informações → Executar assim mesmo**, após conferir o hash. |
 | App não abre | Verifique se há uma instância antiga travada no Gerenciador de Tarefas e tente novamente. |
 | Dashboard zerado | É normal em instalação nova: os números aparecem depois das primeiras conversas. |

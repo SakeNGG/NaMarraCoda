@@ -2,6 +2,22 @@
 
 Mudanças visíveis para quem usa o aplicativo desktop no Windows.
 
+## [1.1.7] — 2026-12-31
+
+## Destaques
+
+- **Skills completas com referências:** ao abrir uma skill, além do conteúdo principal agora aparecem os arquivos de referência que vêm com ela (guias, etapas, exemplos e scripts). Dá para ler cada referência, voltar para a skill, copiar ou inserir direto no composer com um clique.
+- **Assistente lê as referências:** o catálogo local de skills agora entrega também a lista de referências e o conteúdo delas sob demanda, então o assistente consulta o material completo da skill, não só o resumo.
+
+## Correções
+
+- **Leitura de referências:** o caminho é validado e travado dentro da pasta da skill, então nenhum arquivo de fora é lido por engano.
+
+### Distribuição
+
+- Instalador: `NaMarraCoda-Setup.exe` — **1.235.986.944 bytes** (≈ 1178,73 GB, inclui o motor e os modelos locais de ditado).
+- SHA-256: `39DC25B598FE770610B9E256F3D99E7F59CB03B275A3E2033736A9308C9BC8D6`.
+
 ## [1.1.6] — 2026-12-31
 
 ## Destaques
