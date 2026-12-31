@@ -56,7 +56,7 @@ Para voltar ao padrão, abra **Configurações › Geral › Aparência** e sele
 
 **Neve**, **Sakura**, **Oceano Vivo** e **Fogo** têm partículas e animações próprias de fundo.
 
-- As animações são **pausadas quando o CodaRage está ligado** e quando a janela fica oculta.
+- As animações continuam rodando com o **CodaRage ligado** (o CodaRage não pausa nem esconde as partículas do tema); só pausam quando a janela fica oculta.
 - Trocar de tema reinicia a cena de fundo.
 - Em máquinas mais modestas, prefira temas sem animação (como NaMarra, Obsidian, Sálvia ou Terminal) para reduzir o uso de recursos.
 
@@ -66,7 +66,7 @@ O **CodaRage** é uma identidade visual vermelha de bancada, independente do tem
 
 - pode ser ligado pelo botão **CodaRage** no rodapé da sidebar;
 - liga sozinho ao usar um jailbreak no chat;
-- pausa as animações do tema enquanto está ativo.
+- mantém as animações e partículas do tema rodando enquanto está ativo.
 
 ## Acessibilidade e escala
 

@@ -33,7 +33,7 @@ Chaves e credenciais ficam apenas no perfil local do app, em `%APPDATA%\ai.namar
 
 ### Gateway local
 
-Quando ligado em **Configurações › Recursos › Gateway local**, o app abre uma API compatível com OpenAI em `127.0.0.1` (porta padrão `4199`, chave padrão `archive-local`). Ele:
+Quando ligado em **Configurações › Recursos › Gateway local**, o app abre uma API compatível com OpenAI em `127.0.0.1` (porta padrão `4199`, chave padrão `namarra-local`). Ele:
 
 - escuta **somente na máquina local** (`127.0.0.1`), não na rede;
 - responde usando os modelos conectados no app;

@@ -164,7 +164,7 @@ No topo, quatro cartões de resumo: **Escala da interface**, **Moldura do app**,
 ### Gateway local
 
 - **Base URL:** `http://127.0.0.1:4199/v1` (a porta pode ser alterada e salva).
-- **Chave (Bearer):** `archive-local`.
+- **Chave (Bearer):** `namarra-local`.
 - **Modelos expostos:** quantidade de modelos disponíveis no app.
 - Botões: **Ligar/Desligar**, **Copiar URL**, **Copiar chave** e **Atualizar status**.
 - Escuta somente em `127.0.0.1` e responde pelos modelos conectados no app.

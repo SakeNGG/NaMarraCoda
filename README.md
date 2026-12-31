@@ -135,16 +135,16 @@ A aba **Configurações › Recursos** reúne os ajustes que deixam o app com a 
 - **Moldura do app** — papel de parede, foto de perfil (até 4 MB) e banner (até 20 MB). As imagens ficam guardadas no perfil local.
 - **Escala da interface** — de **80% a 130%**, em passos de 5%, com atalhos em 80%, 100%, 115% e 130%.
 - **Som de clique** — liga/desliga, escolha um som próprio, teste ou remova.
-- **Gateway local** — API compatível com OpenAI em `127.0.0.1`, porta padrão `4199`, chave `archive-local`, usando os modelos conectados no app.
+- **Gateway local** — API compatível com OpenAI em `127.0.0.1`, porta padrão `4199`, chave `namarra-local`, usando os modelos conectados no app.
 - **Atualizador** — verifica novas versões no repositório oficial, com opção de atualizar sozinho e botão **Verificar agora**.
 - **Ditado por voz** — transcrição local em português com `whisper.cpp`, parciais em tempo real e parada automática na pausa.
 - **Jailbreaks e MCPs** — mostra o jailbreak ativo, abre a biblioteca de jailbreaks e permite **Fundir MCPs** para adicionar o servidor de skills do NaMarra Coda aos servidores que você já usa.
 
 ### CodaRage, AutoJailbreak e desempenho
 
-- **CodaRage** é a identidade vermelha de bancada: fica no rodapé da sidebar, liga pelo botão próprio ou ao usar um jailbreak no chat e pausa as animações do tema.
+- **CodaRage** é a identidade vermelha de bancada: fica no rodapé da sidebar, liga pelo botão próprio ou ao usar um jailbreak no chat e **não pausa nem esconde as animações e partículas do tema**.
 - **AutoJailbreak** aplica o perfil de jailbreak certo para cada modelo conectado. É um toggle independente do CodaRage.
-- **Compactação automática** resume conversas longas para poupar contexto.
+- **Compactação automática** vem **ligada por padrão** e resume conversas longas para evitar o estouro de contexto (`maximum context length`); pode ser desligada no toggle da página inicial.
 - **Economia de tokens** usa resumo incremental do histórico e leitura por trecho.
 
 ### Temas
@@ -176,7 +176,7 @@ Use os modelos conectados no NaMarra Coda em qualquer cliente compatível com Op
 | Campo | Valor padrão |
 |---|---|
 | Base URL | `http://127.0.0.1:4199/v1` |
-| Chave (Bearer) | `archive-local` |
+| Chave (Bearer) | `namarra-local` |
 | Porta | configurável em **Recursos › Gateway local** |
 | Escuta | somente em `127.0.0.1` |
 
@@ -192,7 +192,7 @@ Ligue o gateway em **Configurações › Recursos** e copie a URL e a chave pelo
 
 1. Baixe o instalador na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**:
 
-   **`NaMarraCoda-Setup.exe`** — 1.235.739.648 bytes (≈ 1,15 GB)
+   **`NaMarraCoda-Setup.exe`** — 1.235.974.656 bytes (≈ 1178,72 GB)
 
 2. Confira o SHA-256 do arquivo baixado:
 

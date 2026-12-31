@@ -2,6 +2,28 @@
 
 Mudanças visíveis para quem usa o aplicativo desktop no Windows.
 
+## [1.1.5] — 2026-12-31
+
+## Destaques
+
+- **Barra de atalhos nova no chat:** os botões Criar Jailbreak, Melhorar, Jailbreak, Exportar TXT e Contexto agora ficam numa cápsula flutuante acima da caixa de mensagem, com visual mais limpo e alinhado.
+- **Microfone ao lado do Enviar:** o botão de ditado foi para o rodapé da caixa de mensagem, colado no botão de enviar.
+- **Tela "O que mudou" ao atualizar:** ao abrir o app numa versão nova, um resumo elegante das novidades e correções aparece uma única vez, com cartões e botão **Começar**. O Atualizador usa o mesmo visual.
+- **Instalador com fonte pixel art 16-bit:** títulos, rótulos e botões do instalador agora usam Pixelify Sans, uma fonte pixelada limpa e legível, em vez da fonte anterior.
+- **CodaRage não pausa mais o tema:** as animações e partículas continuam rodando com o CodaRage ligado; só pausam quando a janela fica oculta.
+- **Cards de Recursos ajustados:** ícone, rótulo e valor alinhados no mesmo centro, sem texto cortado em telas menores.
+
+## Correções
+
+- **Conversas longas:** a compactação automática de contexto agora vem ligada por padrão, corrigindo os erros `maximum context length` e `Response still truncated` em chats longos. Perfis antigos recebem a migração automaticamente.
+- **Gateway local:** a chave padrão passou a ser `namarra-local`. Quem usa a chave antiga em clientes externos precisa atualizar em **Configurações › Recursos › Gateway local**.
+- **Atualizador:** só instala depois de validar o instalador baixado e mostra sempre a versão mais recente publicada.
+
+### Distribuição
+
+- Instalador: `NaMarraCoda-Setup.exe` — **1.235.974.656 bytes** (≈ 1178,72 GB, inclui o motor e os modelos locais de ditado).
+- SHA-256: `D984ECECC85D6486751EBBE7745FC61F371D89E5732777BEEA19C9634C86AF36`.
+
 ## [1.1.4] — 2026-12-30
 
 ### Adicionado
