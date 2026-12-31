@@ -13,7 +13,7 @@ Na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/lates
 Compare o SHA-256 com o hash oficial:
 
 ```text
-39DC25B598FE770610B9E256F3D99E7F59CB03B275A3E2033736A9308C9BC8D6
+327E4CAA68AACACFBECCC7073413AC0BD1474E30968886B01E2670DD6ED508FD
 ```
 
 No PowerShell:
@@ -173,7 +173,7 @@ Em **Configurações › Recursos › Atualizador**, clique em **Verificar agora
 
 ### Apareceu "maximum context length" ou "Response still truncated"
 
-São dois limites do provedor de IA: o de **contexto** (a conversa ficou grande demais para o modelo) e o de **saída** (a resposta passou do máximo de tokens e o app tentou continuar duas vezes). A partir da v1.1.7 a **Compactação automática** vem ligada por padrão e resume os turnos antigos antes do limite — verifique o chip **Compactação automática ligada** na página inicial. Se o erro aparecer mesmo assim, abra uma conversa nova para começar com contexto limpo.
+São dois limites do provedor de IA: o de **contexto** (a conversa ficou grande demais para o modelo) e o de **saída** (a resposta passou do máximo de tokens e o app tentou continuar duas vezes). A partir da v1.1.8 a **Compactação automática** vem ligada por padrão e resume os turnos antigos antes do limite — verifique o chip **Compactação automática ligada** na página inicial. Se o erro aparecer mesmo assim, abra uma conversa nova para começar com contexto limpo.
 
 ### Como desinstalo?
 

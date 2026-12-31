@@ -2,6 +2,24 @@
 
 Mudanças visíveis para quem usa o aplicativo desktop no Windows.
 
+## [1.1.8] — 2026-12-31
+
+## Destaques
+
+- **Prompts arrumados:** a aba Prompts do painel agora mostra cada prompt em um cartão limpo, com título, etiqueta, descrição e informações em linhas separadas. Sem texto cortado, sem colunas espremidas e sem rolagem lateral.
+- **Ícones dos provedores de volta:** a lista de provedores voltou a exibir o ícone de cada serviço ao lado do nome.
+- **CodaRage com espaço:** o botão do CodaRage na barra lateral ganhou respiro e ficou separado dos outros itens.
+
+## Correções
+
+- **Lista de prompts:** cartões reorganizados para leitura confortável em qualquer largura de painel.
+- **Barra lateral:** espaçamento ajustado ao redor do CodaRage para não ficar colado aos demais botões.
+
+### Distribuição
+
+- Instalador: `NaMarraCoda-Setup.exe` — **1.235.986.944 bytes** (≈ 1178,73 GB, inclui o motor e os modelos locais de ditado).
+- SHA-256: `327E4CAA68AACACFBECCC7073413AC0BD1474E30968886B01E2670DD6ED508FD`.
+
 ## [1.1.7] — 2026-12-31
 
 ## Destaques

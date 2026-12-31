@@ -31,7 +31,7 @@ Get-FileHash .\NaMarraCoda-Setup.exe -Algorithm SHA256 | Format-List
 O hash precisa ser exatamente:
 
 ```text
-39DC25B598FE770610B9E256F3D99E7F59CB03B275A3E2033736A9308C9BC8D6
+327E4CAA68AACACFBECCC7073413AC0BD1474E30968886B01E2670DD6ED508FD
 ```
 
 Se não bater, apague o arquivo e baixe novamente. Um download interrompido pode gerar um executável incompleto.
