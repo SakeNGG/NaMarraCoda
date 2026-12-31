@@ -6,14 +6,14 @@ Respostas rápidas para as dúvidas mais comuns de quem está começando ou reso
 
 ### Qual é o arquivo certo para baixar?
 
-Na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**, baixe **`NaMarraCoda-Setup.exe`** (1.235.974.656 bytes, ≈ 1178,72 GB) e, se quiser conferir, o `SHA256SUMS.txt`.
+Na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**, baixe **`NaMarraCoda-Setup.exe`** (1.235.983.872 bytes, ≈ 1178,73 GB) e, se quiser conferir, o `SHA256SUMS.txt`.
 
 ### Como sei se o download está completo?
 
 Compare o SHA-256 com o hash oficial:
 
 ```text
-D984ECECC85D6486751EBBE7745FC61F371D89E5732777BEEA19C9634C86AF36
+237A275EECF1B791D45D5742C4FDE556760E23D628DDA88B24DB0898916384C9
 ```
 
 No PowerShell:
@@ -173,7 +173,7 @@ Em **Configurações › Recursos › Atualizador**, clique em **Verificar agora
 
 ### Apareceu "maximum context length" ou "Response still truncated"
 
-São dois limites do provedor de IA: o de **contexto** (a conversa ficou grande demais para o modelo) e o de **saída** (a resposta passou do máximo de tokens e o app tentou continuar duas vezes). A partir da v1.1.5 a **Compactação automática** vem ligada por padrão e resume os turnos antigos antes do limite — verifique o chip **Compactação automática ligada** na página inicial. Se o erro aparecer mesmo assim, abra uma conversa nova para começar com contexto limpo.
+São dois limites do provedor de IA: o de **contexto** (a conversa ficou grande demais para o modelo) e o de **saída** (a resposta passou do máximo de tokens e o app tentou continuar duas vezes). A partir da v1.1.6 a **Compactação automática** vem ligada por padrão e resume os turnos antigos antes do limite — verifique o chip **Compactação automática ligada** na página inicial. Se o erro aparecer mesmo assim, abra uma conversa nova para começar com contexto limpo.
 
 ### Como desinstalo?
 

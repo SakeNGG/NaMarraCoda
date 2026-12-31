@@ -192,7 +192,7 @@ Ligue o gateway em **Configurações › Recursos** e copie a URL e a chave pelo
 
 1. Baixe o instalador na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**:
 
-   **`NaMarraCoda-Setup.exe`** — 1.235.974.656 bytes (≈ 1178,72 GB)
+   **`NaMarraCoda-Setup.exe`** — 1.235.983.872 bytes (≈ 1178,73 GB)
 
 2. Confira o SHA-256 do arquivo baixado:
 

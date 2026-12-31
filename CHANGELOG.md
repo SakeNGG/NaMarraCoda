@@ -2,6 +2,29 @@
 
 Mudanças visíveis para quem usa o aplicativo desktop no Windows.
 
+## [1.1.6] — 2026-12-31
+
+## Destaques
+
+- **Painel reformulado:** o painel NaMarra ganhou layout novo em três colunas, abas sem rolagem lateral e apenas funções úteis: Início, Memória, Cérebro, Tokens, AutoJailbreak, Skills, Prompts, Market e Temas. Os botões RAGE e CFG saíram do cabeçalho (o CodaRage continua em Temas).
+- **Tokens com dados reais:** a aba Tokens agora mostra o uso verdadeiro da sua conta: tokens totais, entrada, saída, raciocínio, cache lido e escrito, sessões, prompts, custo, uso por modelo, sessões recentes e últimos dias. Também traz o estado real da Economia de tokens, o quanto da entrada veio do cache e a compactação automática.
+- **Memória e Cérebro explicados:** cada aba abre com um guia curto de para que serve, como funciona e o intuito, além de um passo a passo. O Cérebro também ganhou um resumo numérico do projeto escaneado (arquivos, tamanho e grupos ativos).
+- **Botão Enviar redesenhado:** novo visual em destaque com o acento do tema, estado desligado limpo e microfone na mesma altura.
+- **Nova sessão mais fácil:** o botão de nova conversa foi para a barra lateral, ao lado de Conversas, e também aparece em Projetos e histórico. O botão antigo escondido atrás do menu saiu.
+- **Fonte pixel no app todo:** títulos, menus, botões e abas usam a fonte pixelada do título "Projetos e histórico", com uma subfonte legível para o chat e o corpo do texto.
+- **Colar no composer:** o botão Colar agora funciona direto na caixa de mensagem.
+
+## Correções
+
+- **Economia de tokens:** o botão não funcionava como interruptor na aba Tokens; agora liga e desliga na hora e atualiza os indicadores.
+- **Colar no chat:** corrigido o colar que não preenchia o campo de mensagem em versões recentes.
+- **Ajustes visuais:** abas e etiquetas sem texto cortado em janelas estreitas, e contadores de Tokens com identificadores corretos (sessões, prompts e custo deixam de se misturar com o contador manual).
+
+### Distribuição
+
+- Instalador: `NaMarraCoda-Setup.exe` — **1.235.983.872 bytes** (≈ 1178,73 GB, inclui o motor e os modelos locais de ditado).
+- SHA-256: `237A275EECF1B791D45D5742C4FDE556760E23D628DDA88B24DB0898916384C9`.
+
 ## [1.1.5] — 2026-12-31
 
 ## Destaques
