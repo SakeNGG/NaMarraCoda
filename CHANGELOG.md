@@ -2,7 +2,7 @@
 
 Primeira versão pública do aplicativo: a **Primeira Beta** do NaMarra Coda.
 
-## [1.2.0] — 2027-01-01
+## [1.2.0] — 2027-01-01 (Primeira Beta)
 
 A **Primeira Beta** do NaMarra Coda chega à v1.2.0 com a cara renovada: os 19 temas ganharam papéis de parede novos, pintados um a um com cena própria, e o app ficou mais confortável de ler e escrever o dia inteiro.
 
@@ -85,7 +85,7 @@ A **Primeira Beta** do NaMarra Coda chega à v1.2.0 com a cara renovada: os 19 t
 - Instalador: `NaMarraCoda-Setup.exe` — **1.247.686.656 bytes** (≈ 1,16 GB · 1189,89 MB, inclui o motor e os modelos locais de ditado).
 - SHA-256: `9922EE9AF8C51D725CB92FDB1A69BAC4ECC81A31C3BAC7F39BC87B6BF000BD76`.
 
-## [1.1.10] — 2026-12-31 (Primeira Beta)
+## [1.1.10] — 2026-12-31
 
 Bem-vindo à primeira beta do NaMarra Coda: um app de IA em PT-BR, feito no Brasil, com motor, skills e ditado rodando no seu próprio computador.
 
