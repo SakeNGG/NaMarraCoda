@@ -2,6 +2,24 @@
 
 Mudanças visíveis para quem usa o aplicativo desktop no Windows.
 
+## [1.1.9] — 2026-12-31
+
+## Destaques
+
+- **Atualizador com progresso:** ao clicar em Baixar e instalar, o card do Atualizador mostra a barra de download, a porcentagem, o tamanho baixado e cada etapa até a instalação.
+- **Reabre sozinho:** depois de instalar a atualização, o app abre de novo automaticamente na versão nova.
+
+## Correções
+
+- **Baixar e instalar:** o botão agora dá retorno na hora, fica desabilitado durante o download e volta com a opção de tentar de novo se algo falhar.
+- **Instalação no lugar certo:** a atualização é aplicada na mesma pasta em que o app está instalado, sem deixar cópia antiga para trás.
+- **Downloads longos:** o tempo limite do download foi ampliado para conexões mais lentas.
+
+### Distribuição
+
+- Instalador: `NaMarraCoda-Setup.exe` — **1.235.990.016 bytes** (≈ 1178,73 GB, inclui o motor e os modelos locais de ditado).
+- SHA-256: `363ACBF19B4597BDA94E58126BA6475ED64906F2394AFE273C25861D1A34F05F`.
+
 ## [1.1.8] — 2026-12-31
 
 ## Destaques
