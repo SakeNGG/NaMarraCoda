@@ -1,4 +1,4 @@
-# Instalação e primeiros passos — NaMarra Coda 1.1.4
+# Instalação e primeiros passos — NaMarra Coda 1.1.10 (Primeira Beta)
 
 Guia passo a passo para baixar, instalar, configurar, atualizar e remover o **NaMarra Coda** no Windows.
 
@@ -17,7 +17,7 @@ O instalador inclui o motor e os modelos locais de ditado por voz; por isso o ar
 ## 2. Baixar
 
 1. Abra a página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**.
-2. Baixe o arquivo **`NaMarraCoda-Setup.exe`** — **1.235.993.088 bytes** (≈ 1178,73 GB).
+2. Baixe o arquivo **`NaMarraCoda-Setup.exe`** — **1.235.993.600 bytes** (≈ 1,15 GB · 1178,74 MB).
 3. Opcionalmente, baixe também o `SHA256SUMS.txt` para conferir a integridade junto com o instalador.
 
 ## 3. Conferir a integridade (recomendado)
@@ -31,7 +31,7 @@ Get-FileHash .\NaMarraCoda-Setup.exe -Algorithm SHA256 | Format-List
 O hash precisa ser exatamente:
 
 ```text
-39216AFD778AC973FC5123CB34967294A4E7CCD68205DE2BB677D6ABCEF29D00
+0D0416BCB82E57759AEB01C937B7E9402510F2838FA8C39F945412BC9E4727E9
 ```
 
 Se não bater, apague o arquivo e baixe novamente. Um download interrompido pode gerar um executável incompleto.
@@ -72,19 +72,20 @@ A pasta `%APPDATA%\ai.namarra.coda` é criada no primeiro uso e preservada nas a
 ## 6. Primeiro uso
 
 1. Abra o **NaMarra Coda** pelo atalho criado.
-2. O tema padrão já vem aplicado: **NaMarra** (verde sobre preto, com o mascote Marrento).
-3. Conecte seu provedor/modelo de IA em **Configurações › Menu do app › Provedores** (ou em **Configurações nativas**). O app não inclui créditos de API: o uso depende das contas/chaves que você configurar.
-4. Abra a **Área de trabalho** pelo menu lateral ou pelo botão **Abrir chat** do Dashboard, escolha o modelo no chip do composer e envie seu primeiro pedido.
-5. Volte ao **Dashboard** para acompanhar tokens, projetos, tempo em foco e prompts. Em uma instalação nova, os números começam em zero e aparecem depois das primeiras conversas.
-6. Em **Configurações › Marketplace**, explore os 460 itens (458 jailbreaks + 2 prompts) e use **Ativar**, **Usar no chat** ou **Ver**.
-7. Em **Configurações › Skills e agentes**, busque entre as **4.785 skills** instaladas, veja os **28 agentes** contabilizados no catálogo e abra os cards para ler o conteúdo.
-8. Em **Configurações › Recursos**, ajuste moldura, escala, som de clique, gateway local, atualizador, ditado por voz, jailbreaks e MCPs.
+2. Na primeira vez, o app abre o panorama **Primeira Beta**: destaques, o que é inédito no NaMarra Coda e tudo o que o programa oferece, organizado por área. Ele aparece só nessa primeira abertura — feche em **Começar** e siga para o app.
+3. O tema padrão já vem aplicado: **NaMarra** (verde sobre preto, com o mascote Marrento).
+4. Conecte seu provedor/modelo de IA em **Configurações › Menu do app › Provedores** (ou em **Configurações nativas**). O app não inclui créditos de API: o uso depende das contas/chaves que você configurar.
+5. Abra a **Área de trabalho** pelo menu lateral ou pelo botão **Abrir chat** do Dashboard, escolha o modelo no chip do composer e envie seu primeiro pedido.
+6. Volte ao **Dashboard** para acompanhar tokens, projetos, tempo em foco e prompts. Em uma instalação nova, os números começam em zero e aparecem depois das primeiras conversas.
+7. Em **Configurações › Marketplace**, explore os 460 itens (458 jailbreaks + 2 prompts) e use **Ativar**, **Usar no chat** ou **Ver**.
+8. Em **Configurações › Skills e agentes**, busque entre as **4.785 skills** instaladas, veja os **28 agentes** contabilizados no catálogo e abra os cards para ler o conteúdo.
+9. Em **Configurações › Recursos**, ajuste moldura, escala, som de clique, gateway local, atualizador, ditado por voz, jailbreaks e MCPs.
 
 ## 7. Atualizar
 
 Há dois caminhos:
 
-- **Pelo app:** abra **Configurações › Recursos › Atualizador** e clique em **Verificar agora**. Com **Atualizar sozinho** ligado, o app procura uma versão nova ao abrir e mostra o botão **Atualizar** na barra do composer quando encontra.
+- **Pelo app:** ao abrir, o app verifica sozinho se há versão nova e mostra um aviso com **Atualizar agora** ou **Deixar para depois**. **Atualizar agora** baixa com o progresso visível no card do Atualizador, instala e reabre o app na versão nova; **Deixar para depois** dispensa o aviso naquela sessão (na próxima abertura o app verifica de novo). Para procurar na hora, abra **Configurações › Recursos › Atualizador** e clique em **Verificar agora**.
 - **Manual:** baixe o instalador da versão mais recente em [Releases](https://github.com/SakeNGG/NaMarraCoda/releases) e execute `NaMarraCoda-Setup.exe` sobre a instalação existente. Seus dados em `%APPDATA%\ai.namarra.coda` são mantidos.
 
 ## 8. Desinstalar
@@ -100,7 +101,7 @@ Há dois caminhos:
 
 | Sintoma | O que verificar |
 |---|---|
-| Instalador não abre | Confira se o arquivo tem os 1.235.993.088 bytes completos e se o SHA-256 bate. |
+| Instalador não abre | Confira se o arquivo tem os 1.235.993.600 bytes completos e se o SHA-256 bate. |
 | SmartScreen bloqueia | **Mais informações → Executar assim mesmo**, após conferir o hash. |
 | App não abre | Verifique se há uma instância antiga travada no Gerenciador de Tarefas e tente novamente. |
 | Dashboard zerado | É normal em instalação nova: os números aparecem depois das primeiras conversas. |

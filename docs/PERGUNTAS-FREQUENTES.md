@@ -6,14 +6,14 @@ Respostas rápidas para as dúvidas mais comuns de quem está começando ou reso
 
 ### Qual é o arquivo certo para baixar?
 
-Na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**, baixe **`NaMarraCoda-Setup.exe`** (1.235.993.088 bytes, ≈ 1178,73 GB) e, se quiser conferir, o `SHA256SUMS.txt`.
+Na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**, baixe **`NaMarraCoda-Setup.exe`** (1.235.993.600 bytes, ≈ 1,15 GB · 1178,74 MB) e, se quiser conferir, o `SHA256SUMS.txt`.
 
 ### Como sei se o download está completo?
 
 Compare o SHA-256 com o hash oficial:
 
 ```text
-39216AFD778AC973FC5123CB34967294A4E7CCD68205DE2BB677D6ABCEF29D00
+0D0416BCB82E57759AEB01C937B7E9402510F2838FA8C39F945412BC9E4727E9
 ```
 
 No PowerShell:
@@ -127,7 +127,7 @@ Eles são **toggles independentes** em **Configurações › Geral › Comportam
 
 ### O tema animado está pesado ou sem animação
 
-**Neve**, **Sakura**, **Oceano Vivo** e **Fogo** pausam as partículas quando o CodaRage está ligado e quando a janela fica oculta. Trocar de tema em **Configurações › Geral › Aparência** reinicia a cena. Se necessário, use um tema sem animação.
+**Neve**, **Sakura**, **Oceano Vivo** e **Fogo** continuam animados com o CodaRage ligado; as partículas só pausam quando a janela fica oculta. Trocar de tema em **Configurações › Geral › Aparência** reinicia a cena. Se necessário, use um tema sem animação.
 
 ### O atalho está sem ícone na barra de tarefas
 
@@ -145,7 +145,7 @@ Sim. A transcrição usa `whisper.cpp` local e o modelo já incluído no instala
 
 ### O ditado mostra "Configurar"
 
-Isso indica que o motor ou o modelo local não foi encontrado. Reinstale o NaMarra Coda com o instalador oficial 1.1.4 ou mais recente e clique em **Verificar de novo** em **Configurações › Recursos › Ditado por voz**.
+Isso indica que o motor ou o modelo local não foi encontrado. Reinstale o NaMarra Coda com o instalador oficial 1.1.10 (Primeira Beta) ou mais recente e clique em **Verificar de novo** em **Configurações › Recursos › Ditado por voz**.
 
 ## Gateway local
 
@@ -169,11 +169,15 @@ Sim. Em **Recursos › Gateway local**, informe a nova porta (entre 1024 e 65535
 
 ### Como atualizo o app?
 
-Em **Configurações › Recursos › Atualizador**, clique em **Verificar agora**. Com **Atualizar sozinho** ligado, o app verifica ao abrir e mostra o botão **Atualizar** na barra do composer quando há versão nova. O card do Atualizador também exibe as **novidades da versão** (o que mudou, melhorias e correções daquele release). Também é possível baixar o instalador da versão mais recente em [Releases](https://github.com/SakeNGG/NaMarraCoda/releases) e instalar por cima.
+Ao abrir, o app verifica sozinho se há versão nova e mostra um aviso com **Atualizar agora** ou **Deixar para depois**. **Atualizar agora** baixa com o progresso visível no card do Atualizador, instala e reabre o app na versão nova. **Deixar para depois** dispensa o aviso naquela sessão; na próxima abertura o app verifica de novo. Para procurar na hora, abra **Configurações › Recursos › Atualizador** e clique em **Verificar agora**. O card do Atualizador também exibe as **novidades da versão**. Também é possível baixar o instalador da versão mais recente em [Releases](https://github.com/SakeNGG/NaMarraCoda/releases) e instalar por cima.
+
+### O que aparece na primeira vez que abro o app?
+
+O panorama **Primeira Beta**, com os destaques da versão, o que é inédito no NaMarra Coda e tudo o que o programa oferece, organizado por área. Ele aparece só na primeira abertura; depois, o modal "O que mudou" só volta quando houver uma versão nova.
 
 ### Apareceu "maximum context length" ou "Response still truncated"
 
-São dois limites do provedor de IA: o de **contexto** (a conversa ficou grande demais para o modelo) e o de **saída** (a resposta passou do máximo de tokens e o app tentou continuar duas vezes). A partir da v1.1.10 a **Compactação automática** vem ligada por padrão e resume os turnos antigos antes do limite — verifique o chip **Compactação automática ligada** na página inicial. Se o erro aparecer mesmo assim, abra uma conversa nova para começar com contexto limpo.
+São dois limites do provedor de IA: o de **contexto** (a conversa ficou grande demais para o modelo) e o de **saída** (a resposta passou do máximo de tokens e o app tentou continuar duas vezes). A **Compactação automática** já vem ligada por padrão e resume os turnos antigos antes do limite — verifique o chip **Compactação automática ligada** na página inicial. Se o erro aparecer mesmo assim, abra uma conversa nova para começar com contexto limpo.
 
 ### Como desinstalo?
 

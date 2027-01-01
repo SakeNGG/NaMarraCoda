@@ -1,4 +1,4 @@
-# Recursos e telas — NaMarra Coda 1.1.4
+# Recursos e telas — NaMarra Coda 1.1.10 (Primeira Beta)
 
 Manual rápido de cada tela, aba e botão do NaMarra Coda. Use os links abaixo para ir direto ao assunto.
 
@@ -16,9 +16,19 @@ A barra lateral esquerda concentra a navegação principal:
 | **CodaRage** | Botão com pill `OFF`/`ON` no rodapé da sidebar |
 | **Suporte** | Recarregar interface, versão, Discord e problemas comuns |
 | **Configurações** | Abas Geral, Marketplace, Skills e agentes, Recursos e Menu do app |
-| **v1.1.4 · Local** | Versão instalada e indicador de modo local |
+| **v1.1.10 · Local** | Versão instalada e indicador de modo local |
 
 No topo da barra lateral, o botão **‹** recolhe a sidebar (de 248 px para 68 px).
+
+## Primeira Beta (primeira abertura)
+
+Na primeira vez que o app abre, ele mostra o panorama **Primeira Beta** no lugar do antigo "O que mudou". É uma apresentação única, lida do corpo da release oficial, com:
+
+- **Destaques** — o que mais chama atenção no programa;
+- **Inédito no NaMarra Coda** — os recursos exclusivos do app, com selo **Inédito** e cartões em destaque;
+- **Tudo que o programa oferece** — todos os recursos organizados em Conversas e trabalho, Provedores, modelos e agentes, Catálogos embutidos, Voz, temas e personalização, e API local, dados e privacidade.
+
+O botão **Começar** fecha o panorama; ele não volta a aparecer nessa instalação. Depois, o modal só abre quando chega uma versão nova.
 
 ## Dashboard
 
@@ -122,7 +132,7 @@ Ao abrir um card, o conteúdo é exibido em uma janela com botão **Copiar**. O 
 
 | Toggle | O que faz |
 |---|---|
-| **CodaRage** | Identidade vermelha de bancada. Liga sozinho ao usar um jailbreak no chat e pausa as animações do tema. |
+| **CodaRage** | Identidade vermelha de bancada. Liga sozinho ao usar um jailbreak no chat e não pausa nem esconde as animações e partículas do tema. |
 | **AutoJailbreak** | Aplica o perfil de jailbreak certo para cada modelo conectado. Com o CodaRage desligado, o jailbreak nativo fica inativo. |
 | **Compactação automática** | Resume conversas longas sozinho para poupar contexto. |
 | **Economia de tokens** | Resumo incremental do histórico e leitura por trecho para gastar menos tokens. |
@@ -136,7 +146,7 @@ Ao abrir um card, o conteúdo é exibido em uma janela com botão **Copiar**. O 
 
 ### Sobre
 
-Mostra o nome **NaMarra Coda**, a versão instalada (ex.: `v1.1.4`) e a assinatura "Marrento, a capivara dev."
+Mostra o nome **NaMarra Coda**, a versão instalada (ex.: `v1.1.10`) e a assinatura "Marrento, a capivara dev."
 
 ## Configurações › Recursos
 
@@ -172,8 +182,9 @@ No topo, quatro cartões de resumo: **Escala da interface**, **Moldura do app**,
 ### Atualizador
 
 - Mostra **Versão atual**, **Repositório oficial** (`SakeNGG/NaMarraCoda`) e o **Estado** da verificação.
-- **Atualizar sozinho:** ao abrir, procura uma versão nova e mostra o botão **Atualizar** na barra do composer.
-- **Verificar agora:** procura atualizações manualmente; se encontrar, o botão **Atualizar** aparece para baixar, instalar e reabrir o app.
+- **Aviso ao abrir:** quando há versão nova, o app mostra um aviso com **Atualizar agora** e **Deixar para depois**. **Atualizar agora** baixa com progresso visível no card do Atualizador, instala e reabre o app na versão nova; **Deixar para depois** dispensa o aviso naquela sessão.
+- **Verificar agora:** procura atualizações manualmente; se encontrar, abre o mesmo aviso para baixar, instalar e reabrir o app.
+- O card também exibe as **novidades da versão** (destaques, o que mudou e correções daquele release).
 
 ### Ditado por voz
 

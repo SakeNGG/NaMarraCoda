@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <img alt="Versão 1.1.4" src="https://img.shields.io/badge/vers%C3%A3o-1.1.4-65F044?style=flat-square&labelColor=050505">
+  <img alt="Versão 1.1.10 — Primeira Beta" src="https://img.shields.io/badge/vers%C3%A3o-1.1.10-65F044?style=flat-square&labelColor=050505">
+  <img alt="Primeira Beta" src="https://img.shields.io/badge/est%C3%A1gio-Primeira%20Beta-9AFF20?style=flat-square&labelColor=050505">
   <img alt="Windows 10 e 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=flat-square&labelColor=050505">
   <img alt="Interface em PT-BR" src="https://img.shields.io/badge/idioma-PT--BR-9AFF20?style=flat-square&labelColor=050505">
   <img alt="Dados locais" src="https://img.shields.io/badge/dados-locais-9DB3A5?style=flat-square&labelColor=050505">
@@ -57,7 +58,7 @@ A interface é toda em **PT-BR**, com o tema **NaMarra** (preto profundo e verde
 
 ## Capturas de tela
 
-Telas da versão **1.1.4** na interface atual:
+Telas da versão **1.1.10 — Primeira Beta**:
 
 | Dashboard | Área de trabalho |
 |---|---|
@@ -136,7 +137,7 @@ A aba **Configurações › Recursos** reúne os ajustes que deixam o app com a 
 - **Escala da interface** — de **80% a 130%**, em passos de 5%, com atalhos em 80%, 100%, 115% e 130%.
 - **Som de clique** — liga/desliga, escolha um som próprio, teste ou remova.
 - **Gateway local** — API compatível com OpenAI em `127.0.0.1`, porta padrão `4199`, chave `namarra-local`, usando os modelos conectados no app.
-- **Atualizador** — verifica novas versões no repositório oficial, com opção de atualizar sozinho e botão **Verificar agora**.
+- **Atualizador** — avisa ao abrir quando há versão nova, com **Atualizar agora** ou **Deixar para depois**; baixa com progresso, instala e reabre o app na versão nova, e ainda tem o botão **Verificar agora**.
 - **Ditado por voz** — transcrição local em português com `whisper.cpp`, parciais em tempo real e parada automática na pausa.
 - **Jailbreaks e MCPs** — mostra o jailbreak ativo, abre a biblioteca de jailbreaks e permite **Fundir MCPs** para adicionar o servidor de skills do NaMarra Coda aos servidores que você já usa.
 
@@ -192,12 +193,12 @@ Ligue o gateway em **Configurações › Recursos** e copie a URL e a chave pelo
 
 1. Baixe o instalador na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**:
 
-   **`NaMarraCoda-Setup.exe`** — 1.235.993.088 bytes (≈ 1178,73 GB)
+   **`NaMarraCoda-Setup.exe`** — 1.235.993.600 bytes (≈ 1,15 GB · 1178,74 MB)
 
 2. Confira o SHA-256 do arquivo baixado:
 
    ```text
-   120DD634954D7A68D4F733DF110FF3017D11D4ED78328C778DD3AEF28226E3A5
+   0D0416BCB82E57759AEB01C937B7E9402510F2838FA8C39F945412BC9E4727E9
    ```
 
 3. Execute o instalador e aguarde a extração. Ao final são criados os atalhos **NaMarra Coda** (Área de Trabalho e Menu Iniciar) e **NaMarra Coda CLI** (Menu Iniciar).
@@ -235,11 +236,12 @@ Guia passo a passo, incluindo instalação silenciosa e desinstalação: [`docs/
 
 ## Primeiros passos
 
-1. **Conecte um provedor/modelo.** Abra **Configurações › Menu do app › Provedores** (ou **Configurações nativas**) e configure a conta/chave do provedor que você quer usar. O NaMarra Coda não inclui créditos de API; o uso depende dos provedores que você conectar.
-2. **Converse na Área de trabalho.** Escolha o modelo no chip do composer, escreva seu pedido e envie. Use `/` para comandos e `@` para contexto.
-3. **Acompanhe o Dashboard.** Depois das primeiras conversas, tokens, projetos, tempo em foco e prompts aparecem com dados reais. Em uma instalação nova, os números começam em zero.
-4. **Explore os catálogos.** Em **Configurações › Marketplace**, ative ou use um jailbreak/prompt. Em **Configurações › Skills e agentes**, busque entre as 4.785 skills ou comece pelas duas em destaque.
-5. **Deixe do seu jeito.** Em **Configurações › Recursos**, escolha tema, papel de parede, escala, som de clique, ditado e gateway local.
+1. **Primeira abertura.** Na primeira vez, o app abre o panorama **Primeira Beta** com os destaques, o que é inédito e tudo o que o programa oferece. Ele aparece só nessa primeira abertura; depois, o modal "O que mudou" só volta quando houver uma versão nova.
+2. **Conecte um provedor/modelo.** Abra **Configurações › Menu do app › Provedores** (ou **Configurações nativas**) e configure a conta/chave do provedor que você quer usar. O NaMarra Coda não inclui créditos de API; o uso depende dos provedores que você conectar.
+3. **Converse na Área de trabalho.** Escolha o modelo no chip do composer, escreva seu pedido e envie. Use `/` para comandos e `@` para contexto.
+4. **Acompanhe o Dashboard.** Depois das primeiras conversas, tokens, projetos, tempo em foco e prompts aparecem com dados reais. Em uma instalação nova, os números começam em zero.
+5. **Explore os catálogos.** Em **Configurações › Marketplace**, ative ou use um jailbreak/prompt. Em **Configurações › Skills e agentes**, busque entre as 4.785 skills ou comece pelas duas em destaque.
+6. **Deixe do seu jeito.** Em **Configurações › Recursos**, escolha tema, papel de parede, escala, som de clique, ditado e gateway local.
 
 ## Privacidade em resumo
 
@@ -253,7 +255,7 @@ Detalhes e instruções para limpar os dados: [`docs/PRIVACIDADE.md`](./docs/PRI
 
 ## Atualização e desinstalação
 
-**Atualizar:** abra **Configurações › Recursos › Atualizador** e clique em **Verificar agora**, ou baixe o instalador mais recente em [Releases](https://github.com/SakeNGG/NaMarraCoda/releases) e instale por cima. Seus dados em `%APPDATA%\ai.namarra.coda` são mantidos.
+**Atualizar:** ao abrir, o app verifica sozinho se há versão nova e mostra um aviso com **Atualizar agora** ou **Deixar para depois**. **Atualizar agora** baixa com progresso, instala e reabre o app na versão nova; **Deixar para depois** dispensa o aviso naquela sessão. Também dá para verificar à mão em **Configurações › Recursos › Atualizador › Verificar agora**, ou baixar o instalador mais recente em [Releases](https://github.com/SakeNGG/NaMarraCoda/releases) e instalar por cima. Seus dados em `%APPDATA%\ai.namarra.coda` são mantidos.
 
 **Desinstalar:** feche o NaMarra Coda, remova `%LOCALAPPDATA%\Programs\NaMarraCoda` e os atalhos **NaMarra Coda** / **NaMarra Coda CLI**. Se quiser apagar também conversas, preferências e logs, remova `%APPDATA%\ai.namarra.coda`. Não há desinstalador separado.
 
@@ -268,7 +270,7 @@ Detalhes e instruções para limpar os dados: [`docs/PRIVACIDADE.md`](./docs/PRI
 | [Skills e agentes](./docs/SKILLS-E-AGENTES.md) | Catálogo, categorias, destaques e como usar |
 | [Privacidade e dados locais](./docs/PRIVACIDADE.md) | O que fica no PC, o que sai e como limpar |
 | [Perguntas frequentes](./docs/PERGUNTAS-FREQUENTES.md) | Problemas comuns, ajustes e onde encontrar cada recurso |
-| [Changelog](./CHANGELOG.md) | O que mudou em cada versão |
+| [Changelog](./CHANGELOG.md) | Histórico de versões |
 | [Avisos de terceiros](./THIRD_PARTY_NOTICES.md) | Componentes de terceiros e licenças |
 
 ## Licença e créditos
