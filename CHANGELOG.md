@@ -8,6 +8,10 @@ Bem-vindo à primeira beta do NaMarra Coda: um app de IA em PT-BR, feito no Bras
 
 Feliz Ano Novo! Que o novo ciclo chegue leve, com tempo para o que importa, ideias claras e coragem para tirar do papel aquilo que você vem adiando.
 
+## Método infinito — inédito e nosso
+
+- **Método infinito:** o nosso método para deixar a IA infinita é **inédito** e **nosso** — nasceu aqui no projeto e não é cópia de nada que já existia.
+
 ## Destaques
 
 - **4.785 skills na sua mão:** catálogo local em 14 categorias, de Segurança Ofensiva e Engenharia Reversa a Vídeo & Motion, UI/UX, Negócios e IA — busca, leitura e uso no chat sem baixar nada.

@@ -15,6 +15,7 @@
   <img alt="Windows 10 e 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=flat-square&labelColor=050505">
   <img alt="Interface em PT-BR" src="https://img.shields.io/badge/idioma-PT--BR-9AFF20?style=flat-square&labelColor=050505">
   <img alt="Dados locais" src="https://img.shields.io/badge/dados-locais-9DB3A5?style=flat-square&labelColor=050505">
+  <img alt="Método infinito — inédito e nosso" src="https://img.shields.io/badge/m%C3%A9todo%20infinito-in%C3%A9dito%20e%20nosso-FF303A?style=flat-square&labelColor=050505">
   <a href="./LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-9DB3A5?style=flat-square&labelColor=050505"></a>
   <a href="https://discord.gg/rBjAaj5ZVa"><img alt="Discord da comunidade" src="https://img.shields.io/badge/Discord-entrar%20na%20comunidade-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=050505"></a>
 </p>
@@ -24,6 +25,7 @@
 </p>
 
 <p align="center">
+  <a href="#m%C3%A9todo-infinito">Método infinito</a> ·
   <a href="#capturas-de-tela">Capturas</a> ·
   <a href="#recursos">Recursos</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
@@ -33,6 +35,10 @@
 </p>
 
 ---
+
+## Método infinito — inédito e nosso
+
+O **método do NaMarra Coda para deixar a IA infinita** é **inédito** e **nosso**: nasceu aqui no projeto e não é cópia de nada que já existia. É um dos diferenciais que só o NaMarra Coda tem.
 
 ## O que é o NaMarra Coda
 

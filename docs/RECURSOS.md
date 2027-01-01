@@ -24,6 +24,7 @@ No topo da barra lateral, o botão **‹** recolhe a sidebar (de 248 px para 68 
 
 Na primeira vez que o app abre, ele mostra o panorama **Primeira Beta** no lugar do antigo "O que mudou". É uma apresentação única, lida do corpo da release oficial, com:
 
+- **Método infinito** — o método do NaMarra Coda para deixar a IA infinita, inédito e nosso;
 - **Destaques** — o que mais chama atenção no programa;
 - **Inédito no NaMarra Coda** — os recursos exclusivos do app, com selo **Inédito** e cartões em destaque;
 - **Tudo que o programa oferece** — todos os recursos organizados em Conversas e trabalho, Provedores, modelos e agentes, Catálogos embutidos, Voz, temas e personalização, e API local, dados e privacidade.

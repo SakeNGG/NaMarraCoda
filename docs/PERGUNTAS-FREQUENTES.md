@@ -46,6 +46,10 @@ Feche uma possível instância antiga travada pelo Gerenciador de Tarefas e abra
 
 ## Primeiros passos e modelos
 
+### O NaMarra Coda tem um método para deixar a IA infinita?
+
+Sim. O método do NaMarra Coda para deixar a IA infinita é **inédito** e **nosso** — nasceu aqui no projeto e não é cópia de nada que já existia.
+
 ### O app já vem com créditos de IA?
 
 Não. O NaMarra Coda é o aplicativo; você conecta os provedores e modelos que quer usar. O uso depende das contas/chaves configuradas por você.
