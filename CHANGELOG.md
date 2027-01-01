@@ -2,6 +2,30 @@
 
 Mudanças visíveis para quem usa o aplicativo desktop no Windows.
 
+## [1.1.10] — 2026-12-31
+
+Feliz Ano Novo! Que o novo ciclo chegue leve, com tempo para o que importa, ideias claras e coragem para tirar do papel aquilo que você vem adiando.
+
+Obrigado por fazer parte do NaMarra Coda em mais uma virada. Que o ano que começa traga projetos que saem do papel, conquistas de verdade e muito orgulho do que você constrói.
+
+## Destaques
+
+- **Aviso de atualização ao abrir:** o app verifica sozinho se há uma versão nova e mostra um aviso com as opções Atualizar agora ou Deixar para depois.
+- **Atualização em um clique:** Atualizar agora baixa, instala e reabre o app na versão nova, com o progresso visível no card do Atualizador.
+- **Composer mais espaçoso:** os controles da barra de mensagem (agente, modelo, AutoJailbreak, editar e rotacionar) ganharam tamanho e espaçamento para não ficarem imprensados.
+- **Recursos sem espaços vazios:** os cartões de Configurações › Recursos agora se ajustam ao conteúdo e são organizados sem buracos entre eles.
+
+## Correções
+
+- **Cartões Gateway local e Atualizador:** o vazio grande embaixo dos cartões foi eliminado; cada um ocupa apenas o espaço que precisa.
+- **Barra do compositor:** botões, microfone e Enviar ficaram alinhados e legíveis em qualquer largura de janela.
+- **Aviso de atualização:** depois de escolher Deixar para depois, o aviso não insiste na mesma versão durante a sessão; ao abrir o app de novo ele verifica outra vez.
+
+### Distribuição
+
+- Instalador: `NaMarraCoda-Setup.exe` — **1.235.993.088 bytes** (≈ 1178,73 GB, inclui o motor e os modelos locais de ditado).
+- SHA-256: `39216AFD778AC973FC5123CB34967294A4E7CCD68205DE2BB677D6ABCEF29D00`.
+
 ## [1.1.9] — 2026-12-31
 
 ## Destaques
