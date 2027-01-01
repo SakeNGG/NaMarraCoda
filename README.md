@@ -204,7 +204,7 @@ Ligue o gateway em **Configurações › Recursos** e copie a URL e a chave pelo
 2. Confira o SHA-256 do arquivo baixado:
 
    ```text
-   0D0416BCB82E57759AEB01C937B7E9402510F2838FA8C39F945412BC9E4727E9
+   9922EE9AF8C51D725CB92FDB1A69BAC4ECC81A31C3BAC7F39BC87B6BF000BD76
    ```
 
 3. Execute o instalador e aguarde a extração. Ao final são criados os atalhos **NaMarra Coda** (Área de Trabalho e Menu Iniciar) e **NaMarra Coda CLI** (Menu Iniciar).
