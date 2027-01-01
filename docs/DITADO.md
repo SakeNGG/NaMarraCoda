@@ -56,7 +56,7 @@ O texto entra no campo do composer e **não é enviado sozinho**. Você pode:
 
 | Situação | O que fazer |
 |---|---|
-| O cartão de ditado mostra **Configurar** | O motor ou o modelo local está ausente ou corrompido. Reinstale o NaMarra Coda com o instalador oficial da versão 1.1.10 (Primeira Beta) ou mais recente e clique em **Verificar de novo**. |
+| O cartão de ditado mostra **Configurar** | O motor ou o modelo local está ausente ou corrompido. Reinstale o NaMarra Coda com o instalador oficial da versão 1.2.0 (Primeira Beta) ou mais recente e clique em **Verificar de novo**. |
 | Nada acontece ao clicar no microfone | Confira se o Windows reconhece um microfone em **Configurações do Windows › Privacidade e segurança › Microfone** e se o app tem permissão de acesso. |
 | O texto não aparece / está vazio | Verifique se o microfone não está mudo, se a entrada correta está selecionada no Windows e se você falou alto o suficiente antes de pausar. |
 | Primeiro parcial demora | Na primeira vez, o motor local leva alguns instantes para aquecer. As próximas falas tendem a responder mais rápido. |

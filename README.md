@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versão 1.1.10 — Primeira Beta" src="https://img.shields.io/badge/vers%C3%A3o-1.1.10-65F044?style=flat-square&labelColor=050505">
+  <img alt="Versão 1.2.0 — Primeira Beta" src="https://img.shields.io/badge/vers%C3%A3o-1.2.0-65F044?style=flat-square&labelColor=050505">
   <img alt="Primeira Beta" src="https://img.shields.io/badge/est%C3%A1gio-Primeira%20Beta-9AFF20?style=flat-square&labelColor=050505">
   <img alt="Windows 10 e 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=flat-square&labelColor=050505">
   <img alt="Interface em PT-BR" src="https://img.shields.io/badge/idioma-PT--BR-9AFF20?style=flat-square&labelColor=050505">
@@ -64,7 +64,7 @@ A interface é toda em **PT-BR**, com o tema **NaMarra** (preto profundo e verde
 
 ## Capturas de tela
 
-Telas da versão **1.1.10 — Primeira Beta**:
+Telas da versão **1.2.0 — Primeira Beta**:
 
 | Dashboard | Área de trabalho |
 |---|---|
@@ -199,7 +199,7 @@ Ligue o gateway em **Configurações › Recursos** e copie a URL e a chave pelo
 
 1. Baixe o instalador na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**:
 
-   **`NaMarraCoda-Setup.exe`** — 1.235.993.600 bytes (≈ 1,15 GB · 1178,74 MB)
+   **`NaMarraCoda-Setup.exe`** — 1.247.686.656 bytes (≈ 1,16 GB · 1189,89 MB)
 
 2. Confira o SHA-256 do arquivo baixado:
 

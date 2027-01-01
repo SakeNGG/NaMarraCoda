@@ -1,4 +1,4 @@
-# Recursos e telas — NaMarra Coda 1.1.10 (Primeira Beta)
+# Recursos e telas — NaMarra Coda 1.2.0 (Primeira Beta)
 
 Manual rápido de cada tela, aba e botão do NaMarra Coda. Use os links abaixo para ir direto ao assunto.
 
@@ -16,7 +16,7 @@ A barra lateral esquerda concentra a navegação principal:
 | **CodaRage** | Botão com pill `OFF`/`ON` no rodapé da sidebar |
 | **Suporte** | Recarregar interface, versão, Discord e problemas comuns |
 | **Configurações** | Abas Geral, Marketplace, Skills e agentes, Recursos e Menu do app |
-| **v1.1.10 · Local** | Versão instalada e indicador de modo local |
+| **v1.2.0 · Local** | Versão instalada e indicador de modo local |
 
 No topo da barra lateral, o botão **‹** recolhe a sidebar (de 248 px para 68 px).
 
@@ -147,7 +147,7 @@ Ao abrir um card, o conteúdo é exibido em uma janela com botão **Copiar**. O 
 
 ### Sobre
 
-Mostra o nome **NaMarra Coda**, a versão instalada (ex.: `v1.1.10`) e a assinatura "Marrento, a capivara dev."
+Mostra o nome **NaMarra Coda**, a versão instalada (ex.: `v1.2.0`) e a assinatura "Marrento, a capivara dev."
 
 ## Configurações › Recursos
 

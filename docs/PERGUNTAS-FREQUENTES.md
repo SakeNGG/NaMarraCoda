@@ -6,14 +6,14 @@ Respostas rápidas para as dúvidas mais comuns de quem está começando ou reso
 
 ### Qual é o arquivo certo para baixar?
 
-Na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**, baixe **`NaMarraCoda-Setup.exe`** (1.235.993.600 bytes, ≈ 1,15 GB · 1178,74 MB) e, se quiser conferir, o `SHA256SUMS.txt`.
+Na página de **[Releases](https://github.com/SakeNGG/NaMarraCoda/releases/latest)**, baixe **`NaMarraCoda-Setup.exe`** (1.247.686.656 bytes, ≈ 1,16 GB · 1189,89 MB) e, se quiser conferir, o `SHA256SUMS.txt`.
 
 ### Como sei se o download está completo?
 
 Compare o SHA-256 com o hash oficial:
 
 ```text
-0D0416BCB82E57759AEB01C937B7E9402510F2838FA8C39F945412BC9E4727E9
+9922EE9AF8C51D725CB92FDB1A69BAC4ECC81A31C3BAC7F39BC87B6BF000BD76
 ```
 
 No PowerShell:
@@ -149,7 +149,7 @@ Sim. A transcrição usa `whisper.cpp` local e o modelo já incluído no instala
 
 ### O ditado mostra "Configurar"
 
-Isso indica que o motor ou o modelo local não foi encontrado. Reinstale o NaMarra Coda com o instalador oficial 1.1.10 (Primeira Beta) ou mais recente e clique em **Verificar de novo** em **Configurações › Recursos › Ditado por voz**.
+Isso indica que o motor ou o modelo local não foi encontrado. Reinstale o NaMarra Coda com o instalador oficial 1.2.0 (Primeira Beta) ou mais recente e clique em **Verificar de novo** em **Configurações › Recursos › Ditado por voz**.
 
 ## Gateway local
 
